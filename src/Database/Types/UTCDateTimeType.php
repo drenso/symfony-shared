@@ -14,6 +14,8 @@ use Override;
 /**
  * Store all datetime types as UTC in the database
  * Source: https://www.doctrine-project.org/projects/doctrine-orm/en/2.7/cookbook/working-with-datetime.html.
+ *
+ * @deprecated doctrine/dbal 4.6.0 deprecated mutable dates
  */
 class UTCDateTimeType extends DateTimeType
 {

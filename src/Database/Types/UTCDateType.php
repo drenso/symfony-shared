@@ -12,6 +12,7 @@ use Drenso\Shared\Helper\DateTimeHelper;
 use Exception;
 use Override;
 
+/** @deprecated doctrine/dbal 4.6.0 deprecated mutable dates */
 class UTCDateType extends DateType
 {
   /** @throws Exception */
