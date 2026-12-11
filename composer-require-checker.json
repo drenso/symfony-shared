@@ -133,6 +133,7 @@
     "Symfony\\Component\\Console\\Output\\OutputInterface",
     "Symfony\\Component\\Console\\Style\\SymfonyStyle",
     "Symfony\\Component\\EventDispatcher\\EventSubscriberInterface",
+    "Symfony\\Component\\Finder\\Finder",
     "Symfony\\Component\\HttpFoundation\\JsonResponse",
     "Symfony\\Component\\HttpFoundation\\Response",
     "Symfony\\Component\\HttpFoundation\\ResponseHeaderBag",
