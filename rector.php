@@ -5,6 +5,7 @@ declare(strict_types=1);
 use Rector\Caching\ValueObject\Storage\FileCacheStorage;
 use Rector\Config\RectorConfig;
 use Rector\Doctrine\Set\DoctrineSetList;
+use Rector\Php55\Rector\String_\StringClassNameToClassConstantRector;
 use Rector\Php81\Rector\Property\ReadOnlyPropertyRector;
 use Rector\Symfony\CodeQuality\Rector\Class_\EventSubscriberToAttributeRector;
 use Rector\Symfony\Symfony73\Rector\Class_\GetFiltersAndFunctionsToAsTwigAttributeRector;
@@ -19,6 +20,9 @@ return RectorConfig::configure()
     // Attributes do not make sense for libraries
     GetFiltersAndFunctionsToAsTwigAttributeRector::class,
     EventSubscriberToAttributeRector::class,
+    StringClassNameToClassConstantRector::class => [
+      'src/Resources/config/**/*.php',
+    ],
   ])
   ->withPhpSets()
   ->withPreparedSets(
